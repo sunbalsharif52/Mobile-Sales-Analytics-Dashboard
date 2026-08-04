@@ -7,15 +7,15 @@ An end-to-end **Power BI** project transforming raw data into an interactive, en
 ## 📊 Dashboard Preview
 
 ### 1. Executive Sales Overview
-![Main Dashboard]<img width="707" height="407" alt="1" src="https://github.com/user-attachments/assets/82a522c9-de54-4de6-9b4e-6305e153fe7f" />
+<img width="707" height="407" alt="1" src="https://github.com/user-attachments/assets/82a522c9-de54-4de6-9b4e-6305e153fe7f" />
 
 
 ### 2. Month-To-Date (MTD) Report
-![MTD Report View]<img width="709" height="406" alt="2" src="https://github.com/user-attachments/assets/806b6425-135e-4b0c-828f-64b3b67e942f" />
+<img width="709" height="406" alt="2" src="https://github.com/user-attachments/assets/806b6425-135e-4b0c-828f-64b3b67e942f" />
 
 
 ### 3. Same Period Last Year (SPLY) Comparison
-![SPLY Report View]<img width="709" height="404" alt="3" src="https://github.com/user-attachments/assets/cb4a0718-7788-462c-b2fc-8c13a57be929" />
+<img width="709" height="404" alt="3" src="https://github.com/user-attachments/assets/cb4a0718-7788-462c-b2fc-8c13a57be929" />
 
 
 ---
