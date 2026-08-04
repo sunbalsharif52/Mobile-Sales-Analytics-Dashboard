@@ -66,9 +66,12 @@ Implemented dynamic measures for key performance indicators (KPIs) and Time Inte
 ## 📂 Repository Structure
 
 ```text
-├── Data/                       # Raw and Processed Datasets
-├── Mobile_Sales_Dashboard.pbix  # Complete Power BI Source File
-├── 1.jpg                       # Executive Sales Overview Screenshot
-├── 2.png                       # MTD Report Screenshot
-├── 3.png                       # SPLY Comparison Screenshot
-└── README.md                   # Detailed Project Documentation
+├── images/
+│   ├── logo/
+│   └── screensshort/
+│       ├── 1.png               # Executive Sales Overview Screenshot
+│       ├── 2.png               # MTD Report Screenshot
+│       └── 3.png               # SPLY Comparison Screenshot
+├── Mobile Sales Data.xlsx      # Raw Data Source
+├── Mobile_Sales_Dashboard.pbix # Complete Power BI Source File
+└── README.md                   # Detailed Project Documentation## 📂 Repository Structure
