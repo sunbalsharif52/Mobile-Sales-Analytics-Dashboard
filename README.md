@@ -7,15 +7,15 @@ An end-to-end **Power BI** project transforming raw data into an interactive, en
 ## 📊 Dashboard Preview
 
 ### 1. Executive Sales Overview
-<img width="707" height="407" alt="1" src="https://github.com/user-attachments/assets/82a522c9-de54-4de6-9b4e-6305e153fe7f" />
+<img width="707" height="407" alt="1" src="https://github.com/user-attachments/assets/2b241682-7162-46e7-af57-9f53a3a4daf2" />
 
 
 ### 2. Month-To-Date (MTD) Report
-<img width="709" height="406" alt="2" src="https://github.com/user-attachments/assets/806b6425-135e-4b0c-828f-64b3b67e942f" />
+<img width="709" height="406" alt="2" src="https://github.com/user-attachments/assets/399eb8ba-59ff-4637-9716-715f76493393" />
 
 
 ### 3. Same Period Last Year (SPLY) Comparison
-<img width="709" height="404" alt="3" src="https://github.com/user-attachments/assets/cb4a0718-7788-462c-b2fc-8c13a57be929" />
+<img width="709" height="404" alt="3" src="https://github.com/user-attachments/assets/999281b9-8c0b-4a7f-a231-a054df6428d7" />
 
 
 ---
@@ -74,4 +74,4 @@ Implemented dynamic measures for key performance indicators (KPIs) and Time Inte
 │       └── 3.png               # SPLY Comparison Screenshot
 ├── Mobile Sales Data.xlsx      # Raw Data Source
 ├── Mobile_Sales_Dashboard.pbix # Complete Power BI Source File
-└── README.md                   # Detailed Project Documentation## 📂 Repository Structure
+└── README.md                   # Detailed Project Documentation
