@@ -239,5 +239,4 @@ Focused on applying economic reasoning, statistical methods, and business intell
 <img width="709" height="404" alt="3" src="https://github.com/user-attachments/assets/999281b9-8c0b-4a7f-a231-a054df6428d7" />
 
 
-rd.pbix # Complete Power BI Source File
-└── README.md                   # Detailed Project Documentation
+
