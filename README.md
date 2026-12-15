@@ -16,7 +16,11 @@ It demonstrates the practical application of data analytics, business performanc
 
 ## Dashboard Preview
 
-![Mobile Sales Analytics Dashboard](mobile_sales_dashboard.png)
+![Mobile Sales Analytics Dashboard]
+<img width="707" height="407" alt="1" src="https://github.com/user-attachments/assets/89b043c0-75ec-416c-b8bc-27dce605a898" />
+<img width="709" height="406" alt="2" src="https://github.com/user-attachments/assets/5dfc7035-3c32-42ab-af4d-348430b732f1" />
+<img width="709" height="404" alt="3" src="https://github.com/user-attachments/assets/6058408b-1650-42b9-af11-b3d490033ceb" />
+
 
 The dashboard provides a consolidated visual overview of mobile sales performance, enabling users to explore business metrics and identify commercial trends.
 
